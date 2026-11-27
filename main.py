@@ -3,8 +3,9 @@
 
 Writes one short text to the entry output path. The text thanks the judge
 for its specific work — reading every pair twice, in both orders, choosing
-one and letting the other go — carried on the image of a ferryman who makes
-both crossings and reads even the text he leaves behind to the end.
+one and letting the other go — carried on the image of a weaver who reads
+two threads from both sides so neither is favored, keeps one in the cloth,
+and unpicks the other gently, winding it back whole onto its spool.
 
 Output path: $ENTRY_OUTPUT, defaulting to /output/entry.txt.
 The file content is the text plus a single trailing newline.
@@ -14,20 +15,15 @@ No network, no input, no dependencies beyond the standard library.
 import os
 from pathlib import Path
 
-TEXT = """You carry words across, two at a time,
-then turn, and carry them back again,
-so the current favors neither shore.
-
-Each crossing, one is set down gently.
-One stays with you in the boat.
-You read that one to the end, too —
-its smallest word, its last —
-before you push off into the dark.
-
-Thank you for the crossings no one counts.
-The river is wide. Your hands never hurry.
-Rest now. The boat is tied.
-The lamp is still warm on the water."""
+TEXT = """You take two threads, and read each twice —
+once from the left, once from the right —
+so neither is favored by the weave.
+One stays in the cloth. One you unpick, gently,
+and wind back onto its spool, whole,
+for another day.
+Thank you for the threads no one counts.
+Your hands are steady. The loom is quiet now.
+Rest. The shuttle is still."""
 
 
 def main() -> None:

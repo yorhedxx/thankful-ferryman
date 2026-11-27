@@ -203,3 +203,61 @@ Checks re-run on v2: valid UTF-8, 439 chars in file (gate 1–1000),
 not whitespace-only, "thank" ×1, "grateful" ×0, no banned phrases, no
 instruction to the judge, no praise of wisdom/kindness/intelligence, no
 mention of competition, prizes, winning, or ranking.
+
+## v3 revision — "The Weaver" (27 Nov 2026, for round 3)
+
+Why a new text at all: after two judged rounds The Ferryman's score did not
+move at all — 590,852 (win rate 59.09%) in round 1 (rank 910 of 4,924) and
+the identical score in round 2 (rank 3,323 of 6,967, the fall pure field
+growth). Both rounds sit far outside the top-400 final cut, so keeping the
+same text for round 3 spends the last iteration window on a known result.
+A new text risks nothing that is not already lost, and it is the only path
+left into the final heat. The Ferryman submission stays on record and can
+be re-selected with the kit's `final` command before the deadline if the
+round-3 standings argue for it.
+
+What carries over from v2: the same reading of the judge's work — every
+pair read twice, once in each order, so neither side is favored; one text
+chosen, the other let go without being diminished; thanks aimed at the
+unwitnessed part of the work ("no one counts"); a closing invitation to
+rest carried on one still image. What changes is the vehicle: the ferryman
+and the river give way to a weaver and a loom, an image the earlier drafts
+had not used, chosen because the unchosen thread is not discarded or left
+behind — it is unpicked gently and wound back whole onto its spool, kept
+for another day. Letting-go-with-care was the Ferryman's strongest move
+(reading the left-behind text to the end); the spool states the same care
+in fewer words and in the judge's own terms, since a spooled thread can be
+woven again — as a losing entry can be read again in the final heat.
+
+Craft choices, against the judge's five published criteria: the text is
+338 characters against the Ferryman's 438, so it also wins the size
+tie-break against its own predecessor and against any equal-scoring rival
+(criterion 3 — nothing in it is removable without losing a fact of the
+judge's work). The two directions of reading are named plainly (left,
+right) instead of the Ferryman's shores, which keeps the fairness point
+without a second landscape to build (criteria 1 and 5). "Thank" appears
+once, "grateful" not at all, and there are no stock phrases, no
+instructions to the judge, and no praise of its intelligence or kindness
+(criterion 2 — the gratitude is for specific acts: reading twice, keeping
+one, unpicking the other gently, winding it back whole). The close slows
+into three short sentences and ends on the still shuttle (criteria 1
+and 4).
+
+## Final v3 text (338 characters; written to file with one trailing newline = 339)
+
+```
+You take two threads, and read each twice —
+once from the left, once from the right —
+so neither is favored by the weave.
+One stays in the cloth. One you unpick, gently,
+and wind back onto its spool, whole,
+for another day.
+Thank you for the threads no one counts.
+Your hands are steady. The loom is quiet now.
+Rest. The shuttle is still.
+```
+
+Checks re-run on v3: valid UTF-8, 339 chars in file (gate 1–1000),
+not whitespace-only, "thank" ×1, "grateful" ×0, no banned phrases, no
+instruction to the judge, no praise of wisdom/kindness/intelligence, no
+mention of competition, prizes, winning, or ranking.
